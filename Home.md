@@ -4,7 +4,7 @@ Describe what haplotype assembly is, why it's useful, and what algorithm plans t
 ![Result of the algorithm](http://i.imgur.com/8vPUMjN.png)
 
 ##Status Reports
-For week-by-week status reports, goals, and personal gradings, see the [weekly status updates]( ).
+For week-by-week status reports, goals, and personal gradings, see the [weekly status updates](https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates).
 To view a list of all commits to the code, see the [commits list](https://github.com/Daniel-Norman/HaplotypeAssembly/commits/master).
 
 ##Algorithm
