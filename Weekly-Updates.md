@@ -1,4 +1,4 @@
-[[Week 1|#week-1---423-to-430]]
+[[Week 1|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-1---423-to-430]]
 
 #Week 1 - 4/23 to 4/30
 ###Status Update
