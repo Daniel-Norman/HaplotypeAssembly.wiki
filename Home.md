@@ -12,6 +12,3 @@ For a detailed description of the algorithm along with time analysis and future 
 
 ##Jokes
 List of super funny and not terrible jokes and puns for the presentation.
-
-###References
-Images by [Eleazar Eskin](http://www.cs.ucla.edu/~eeskin/).
