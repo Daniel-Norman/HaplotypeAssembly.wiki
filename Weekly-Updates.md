@@ -40,3 +40,22 @@ Should be addressed in medium assembler.
 
 ###Problems Solved This Week
 Created the easy assembler for assuming zero read errors.
+
+#Week 3 - 5/8 to 5/14
+###Weekly Progress
+I created a working algorithm for the medium project that can allow errors in the reads.
+I fixed adding errors to reads.
+I started collecting data for the presentation for medium and easy projects.
+
+###Next Week Plan
+* Think of an algorithm for the hard project
+* Improve medium algorithm
+
+###Grade for the Week
+A
+
+###Problems That Came Up
+The medium assembler is relatively slow, and sometimes has terrible results. Often it is much better than easy, such as a strip having 0-2 switch distance on medium and 100 on easy for a strip of length 1000 and error 10%, but occasionally medium will have a switch distance of 300+.
+
+###Problems Solved This Week
+Created the medium assembler to handle errors in reads.
