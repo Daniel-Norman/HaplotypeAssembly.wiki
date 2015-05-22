@@ -61,3 +61,20 @@ The medium assembler is relatively slow, and sometimes has terrible results. Oft
 
 ###Problems Solved This Week
 Created the medium assembler to handle errors in reads.
+
+#Week 3 - 5/15 to 5/21
+###Weekly Progress
+I created a basic working hard algorithm, but it requires rather specific input to give good results.
+
+###Next Week Plan
+* Improve algorithms
+* Work on presentation
+
+###Grade for the Week
+B-
+
+###Problems That Came Up
+The hard assembler only works with lots of overlap and large read sizes.
+
+###Problems Solved This Week
+Created the hard assembler that can handle solving 3 haplotypes.
