@@ -3,6 +3,8 @@
 [[Week 2 - 4/31 to 5/7|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-2---431-to-57]]
 
 [[Week 3 - 5/8 to 5/14|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-3---58-to-514]]
+
+[[Week 4 - 5/15 to 5/21|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-4---515-to-521]]
 #Week 1 - 4/23 to 4/30
 ###Weekly Progress
 The project page and wiki are up.
@@ -62,7 +64,7 @@ The medium assembler is relatively slow, and sometimes has terrible results. Oft
 ###Problems Solved This Week
 Created the medium assembler to handle errors in reads.
 
-#Week 3 - 5/15 to 5/21
+#Week 4 - 5/15 to 5/21
 ###Weekly Progress
 I created a basic working hard algorithm, but it requires rather specific input to give good results.
 
