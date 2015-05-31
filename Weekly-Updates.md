@@ -5,6 +5,9 @@
 [[Week 3 - 5/8 to 5/14|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-3---58-to-514]]
 
 [[Week 4 - 5/15 to 5/21|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-4---515-to-521]]
+
+[[Week 5 - 5/22 to 5/28|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-5---522-to-528]]
+
 #Week 1 - 4/23 to 4/30
 ###Weekly Progress
 The project page and wiki are up.
@@ -80,3 +83,14 @@ The hard assembler only works with lots of overlap and large read sizes.
 
 ###Problems Solved This Week
 Created the hard assembler that can handle solving 3 haplotypes.
+
+#Week 5 - 5/22 to 5/28
+###Weekly Progress
+Worked on other homework.
+
+###Next Week Plan
+* Improve medium algorithm for presentation
+* Finish the powerpoint
+
+###Grade for the Week
+D
