@@ -8,6 +8,8 @@
 
 [[Week 5 - 5/22 to 5/28|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-5---522-to-528]]
 
+[[Week 6 - 5/29 to 6/4|https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Weekly-Updates#week-6---529-to-64]]
+
 #Week 1 - 4/23 to 4/30
 ###Weekly Progress
 The project page and wiki are up.
