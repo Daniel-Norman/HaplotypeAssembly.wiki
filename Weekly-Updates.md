@@ -94,3 +94,12 @@ Worked on other homework.
 
 ###Grade for the Week
 D
+
+#Week 6 - 5/29 to 6/4
+###Weekly Progress
+I created and presented the presentation.
+###Next Week Plan
+* Finalize the code
+
+###Grade for the Week
+A+
