@@ -10,6 +10,3 @@ See the [commits list](https://github.com/Daniel-Norman/HaplotypeAssembly/commit
 
 ##Algorithm
 For a detailed description of the algorithm along with time analysis and future goals, see [algorithm](https://github.com/Daniel-Norman/HaplotypeAssembly/wiki/Algorithm).
-
-##Jokes
-List of super funny and not terrible jokes and puns for the presentation.
